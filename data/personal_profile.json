@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "personal_profile": {
+    "name": "Partha",
+    "professional_profile": ""
+  },
+  "education": [
+    {
+      "institution": "Assam Down Town University",
+      "degree": "B.Tech",
+      "field": "Computer Science and Engineering",
+      "expected_graduation": "2027"
+    }
+  ],
+  "technical_skills": [
+    "Python",
+    "Java",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "SQL",
+    "HTML",
+    "CSS"
+  ],
+  "projects": [
+    {
+      "name": "Raftar",
+      "description": "",
+      "technologies": []
+    },
+    {
+      "name": "DigiClassroom",
+      "description": "",
+      "technologies": []
+    },
+    {
+      "name": "LoopIt",
+      "description": "",
+      "technologies": []
+    }
+  ],
+  "internship": [
+    {
+      "organization": "OM Industries",
+      "role": "",
+      "start": "July 2025",
+      "end": "September 2025",
+      "details": ""
+    }
+  ],
+  "certifications": [],
+  "achievements": [],
+  "career_interests": []
+}

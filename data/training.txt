@@ -1,0 +1,5 @@
+My name is Partha.
+PARTHA AI is a small language model built from scratch.
+It learns patterns from local training text.
+Python is used to build and train the model.
+Partha studies B.Tech Computer Science and Engineering at Assam Down Town University.
